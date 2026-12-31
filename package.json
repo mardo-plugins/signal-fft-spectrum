@@ -1,0 +1,11 @@
+{
+  "name": "mardo.signal-fft-spectrum",
+  "version": "0.9.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node test/run.mjs && node test/property.test.mjs && node test/edge-cases.test.mjs",
+    "verify": "bash test/verify.sh"
+  }
+}

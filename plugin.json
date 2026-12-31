@@ -1,0 +1,40 @@
+{
+  "api": 1,
+  "id": "mardo.signal-fft-spectrum",
+  "name": "FFT Spectrum Studio",
+  "version": "0.9.0",
+  "minMardo": "1.2.8",
+  "description": "Synthesize signals and inspect complex FFTs, distortion and digital filter responses in Markdown. Copy an SVG or the underlying measurements offline.",
+  "main": "main.js",
+  "scope": "editor",
+  "documents": [
+    "*.md",
+    "*.markdown",
+    "*.mdown"
+  ],
+  "permissions": [
+    "clipboard"
+  ],
+  "commands": [
+    {
+      "id": "spectrum-inspect",
+      "title": "FFT Spectrum Studio · Inspect block"
+    },
+    {
+      "id": "spectrum-copy-svg",
+      "title": "FFT Spectrum Studio · Copy SVG"
+    },
+    {
+      "id": "spectrum-copy-data",
+      "title": "FFT Spectrum Studio · Copy numerical report"
+    }
+  ],
+  "settings": [
+    {
+      "id": "inline",
+      "title": "Show diagrams below fenced blocks",
+      "type": "boolean",
+      "default": true
+    }
+  ]
+}
